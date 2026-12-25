@@ -1,0 +1,1 @@
+# Natsuno-Kanata-PROLOGUE-English-Translation
